@@ -16,7 +16,7 @@ Key Insights
 - Products that need reordering
 
  Dashboard Preview
-![Retail Inventory Dashboard](Retail_Inventory_Dashboard.pdf)
+[Retail Inventory Dashboard](Retail_Inventory_Dashboard.pdf)
 
  What I Did
 - Cleaned and transformed data in Power Query
